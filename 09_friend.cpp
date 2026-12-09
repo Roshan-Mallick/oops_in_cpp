@@ -11,16 +11,17 @@ class student {
 
     friend void set_data( student &s , string name , int roll);
 
-    public : void display() {
-
-            cout << "Name = " << name << endl ;
-            cout << "Roll = " << roll << endl ;
-             }
+    friend void display( student &s );
 };
 
 void set_data(student &s , string name , int roll ) {
     s.name = name ;
     s.roll = roll ;
+}
+
+void display(student &s){
+    cout << "Name : " << s.name << endl ;
+    cout << "Roll : " << s.roll << endl ;
 }
 
 int main  () {
@@ -30,7 +31,7 @@ int main  () {
 
     set_data(s1,"Roshan Mallick", 1117);
 
-    s1.display();
+    display(s1);
 
     return 0;
 }
