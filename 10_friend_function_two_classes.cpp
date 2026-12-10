@@ -9,7 +9,7 @@ class student {
 private : string name = "Roshan Mallick";
           int roll = 1177;
 
-public : friend void display( student &s , result &r);
+friend void display( student &s , result &r);
 
 };
 
@@ -18,7 +18,7 @@ class result {
     private : float marks = 85;
               char grade = 'A';
 
-    public : friend void display( student &s , result &r);
+    friend void display( student &s , result &r);
 };
 
 void display( student &s , result &r) {
