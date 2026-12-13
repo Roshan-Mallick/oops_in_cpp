@@ -43,7 +43,7 @@ class multiply {
         multiply operator*( multiply obj) {
             return multiply(
                 (real * obj.real - imag * obj.imag),
-                (imag * obj.imag + imag * obj.real)
+                (real * obj.imag + imag * obj.real)
             );
         }
 
